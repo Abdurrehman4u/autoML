@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+*.joblib
+*.pkl
+*.model
+.DS_Store
+Thumbs.db
+docs/
+demo/*.mp4
+demo/*.mp3
+demo/*.jpg
